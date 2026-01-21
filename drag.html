@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>to the liste</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<body dir="rtl">
+    <div class="cont">
+        <div class="ct_todo">
+    <h1>la liste</h1>
+    <form action="" class="f_tach">
+    <input type="text" name="" id="in_tach" class="in_tach" placeholder="ajouter une nouvelle tach">
+    <button type="submit">+</button>
+    </form>
+    <div class="box_cont">
+        <div class="box" id="box_todo">
+            <h3 class="head">taches accomplir</h3>
+            <p class="tach" draggable="true">verset coranique</p>
+            <p class="tach" draggable="true">verset</p>
+            <p class="tach" draggable="true">coranique</p>
+            </div>
+            <div class="box" id="box_doing">
+                <h3 class="head">taches accomplir</h3>
+                <p class="tach" draggable="true">verset coranique</p>
+                </div>
+                <div class="box" id="done">
+                    <h3 class="head">taches accomplir</h3>
+                    <p class="tach" draggable="true">verset coranique</p>
+                    </div>
+                    </div>
+                    <script>
+                        const boxes=document.querySelectorAll(".box");
+                        const taches=document.querySelectorAll(".tach");
+                        taches.forEach(tach=>{
+                            tach.addEventListener('dragstart',()=>{
+                                tach.classList.add('selectionner');
+                            });
+                            tach.addEventListener('dragend',()=>{
+                                tach.classList.remove('selectionner');
+                            });
+                        });
+                        
+                    </script>
+</body>
+</html>
